@@ -6,10 +6,12 @@ edition = "2024"
 [dependencies]
 aoc-runner = "0.3.0"
 aoc-runner-derive = "0.3.0"
+indicatif = { version = "0.18.6", features = ["rayon"] }
 itertools = "0.14.0"
 kinded = "0.5.1"
 pathfinding = "4.17.0"
 petgraph = "0.8.3"
+rayon = "1.12.0"
 
 [lints.clippy]
 pedantic = "deny"
